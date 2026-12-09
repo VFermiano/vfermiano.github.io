@@ -15,11 +15,6 @@ var addressPoints = [
     -53.2
   ],
   [
-    "Contributed Talk at the XI Encontro de F\u00edsica e Astronomia da UFSC<br />XI Encontro de F\u00edsica e Astronomia da UFSC; Florian\u00f3polis, Brazil",
-    -27.5973002,
-    -48.5496098
-  ],
-  [
     "Contributed Talk at the XXI SOCHIAS Annual Meeting<br />XXI SOCHIAS Annual Meeting; Chile",
     -31.7613365,
     -71.3187697
@@ -28,5 +23,10 @@ var addressPoints = [
     "The Young Exoplanetary System TOI-4562: Confirming the Presence of a Third Body in the System<br />Universidad de Valpara\u00edso; Valpara\u00edso, Chile",
     -33.0458456,
     -71.6196749
+  ],
+  [
+    "Contributed Talk at the XI Encontro de F\u00edsica e Astronomia da UFSC<br />XI Encontro de F\u00edsica e Astronomia da UFSC; Florian\u00f3polis, Brazil",
+    -27.5973002,
+    -48.5496098
   ]
 ];
