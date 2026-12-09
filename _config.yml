@@ -25,9 +25,9 @@ author:
   avatar           : "profile.png"
   name             : "Vitor Fermiano"
   pronouns         : # example: "she/her"  
-  bio              : "Short biography for the left-hand sidebar"
+  bio              : "I am an astrophysics PhD student working in observational astronomy, with a particular interest in stellar variability, young stellar objects and exoplanets"
   location         : "Valparaiso, Chile"
-  employer         : "Universidad de Valparaiso"
+  employer         : "Instituto de Física y Astronomía, Universidad de Valparaiso"
   uri              : # URL
   email            : "vitor.freitas@postgrado.uv.cl" 
 
