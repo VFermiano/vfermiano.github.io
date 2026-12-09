@@ -4,7 +4,7 @@ collection: talks
 type: "Contributed Talk"
 permalink: /talks/2023-09-vvvx-survey-meeting
 venue: "11th VVVX Survey Meeting"
-date: "2023-09"
+date: "2023-10-11"
 location: "Specola Vaticana, Italy"
 ---
 
