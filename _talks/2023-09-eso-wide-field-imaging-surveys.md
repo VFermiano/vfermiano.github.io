@@ -4,7 +4,7 @@ collection: talks
 type: "Contributed Talk"
 permalink: /talks/2023-09-eso-wide-field-imaging-surveys
 venue: "A Decade of ESO Wide-field Imaging Surveys"
-date: 2023-10
+date: 2023-10-20
 location: "Munich, Germany"
 ---
 
